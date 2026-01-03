@@ -1,0 +1,402 @@
+/* CSS Variables */
+:root {
+    --primary-color: #7D21FE;
+    --background-color: #FFFFFF;
+    --text-primary: #0A003D;
+    --text-secondary: rgba(10, 0, 61, 0.5);
+    --error-color: #FD5668;
+    --accent-pink: #F83DCC;
+    --container-bg: rgba(245, 244, 244, 0.5);
+    --shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    line-height: normal;
+    width: 100%;
+}
+
+/* Main Content */
+.main-content {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0;
+    background-color: var(--background-color);
+}
+
+.content-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 153px 20px 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Title Section */
+.title-section {
+    width: 100%;
+    max-width: 1032px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px;
+}
+
+.page-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: normal;
+    margin: 0;
+    text-align: left;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Modal Container */
+.modal-container {
+    width: 100%;
+    max-width: 1032px;
+    height: 487px;
+    background-color: var(--container-bg);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 49px 0 0 0;
+    overflow: hidden;
+}
+
+/* Error Icon Container */
+.error-icon-container {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    flex-shrink: 0;
+}
+
+.error-icon {
+    width: 70px;
+    height: 70px;
+    display: block;
+}
+
+/* Confirmation Content */
+.confirmation-content {
+    width: 100%;
+    max-width: 478px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 0 10px;
+    margin-bottom: 24px;
+}
+
+.confirmation-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: normal;
+    text-align: center;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.confirmation-message {
+    font-family: 'Cairo', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--text-primary);
+    line-height: normal;
+    text-align: center;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Action Buttons */
+.action-buttons {
+    position: absolute;
+    bottom: 19px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    padding: 0;
+}
+
+.btn {
+    width: 100px;
+    height: 50px;
+    border-radius: 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    padding: 14px 0;
+    border: 1px solid var(--accent-pink);
+}
+
+.btn-cancel {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--accent-pink);
+}
+
+.btn-cancel:hover {
+    background-color: rgba(248, 61, 204, 0.1);
+    transform: scale(1.02);
+}
+
+.btn-cancel:active {
+    transform: scale(0.98);
+}
+
+.btn-deactivate {
+    background-color: var(--accent-pink);
+    color: var(--background-color);
+    border: 1px solid var(--accent-pink);
+    font-weight: 600;
+}
+
+.btn-deactivate:hover {
+    background-color: #E62DB8;
+    transform: scale(1.02);
+}
+
+.btn-deactivate:active {
+    transform: scale(0.98);
+}
+
+/* Focus States for Accessibility */
+.btn:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Responsive Styles - Mobile First */
+@media (max-width: 767px) {
+    .content-wrapper {
+        padding: 20px 13px 40px 13px;
+        gap: 20px;
+    }
+
+    .title-section {
+        padding: 10px 0;
+        max-width: 100%;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .modal-container {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-height: 400px;
+        padding: 30px 20px 100px 20px;
+        border-radius: 12px;
+    }
+
+    .error-icon-container {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 20px;
+    }
+
+    .error-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .confirmation-content {
+        max-width: 100%;
+        gap: 16px;
+        margin-bottom: 20px;
+    }
+
+    .confirmation-title {
+        font-size: 24px;
+        white-space: normal;
+    }
+
+    .confirmation-message {
+        font-size: 20px;
+        white-space: normal;
+        line-height: 1.4;
+    }
+
+    .action-buttons {
+        position: static;
+        transform: none;
+        width: 100%;
+        flex-direction: row;
+        gap: 12px;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .btn {
+        
+        max-width: 300px;
+    }
+}
+
+/* Tablet Styles */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .content-wrapper {
+        padding: 20px 20px 40px 20px;
+        gap: 24px;
+    }
+
+    .title-section {
+        max-width: 100%;
+    }
+
+    .modal-container {
+        width: 100%;
+        max-width: 800px;
+        height: auto;
+        min-height: 450px;
+        padding: 40px 20px 100px 20px;
+    }
+
+    .confirmation-content {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .confirmation-title {
+        font-size: 26px;
+    }
+
+    .confirmation-message {
+        font-size: 22px;
+    }
+
+    .action-buttons {
+        position: static;
+        transform: none;
+        width: 100%;
+        justify-content: end;
+        margin-top: 30px;
+        padding: 0;
+    }
+
+    .btn {
+        width: 150px;
+    }
+}
+
+/* Desktop Styles */
+@media (min-width: 1024px) {
+    .content-wrapper {
+        padding: 153px 20px 40px 20px;
+        gap: 24px;
+    }
+
+    .title-section {
+        max-width: 1032px;
+    }
+
+    .modal-container {
+        width: 1032px;
+        max-width: 1032px;
+        height: 487px;
+        padding: 49px 0 0 0;
+    }
+
+    .confirmation-content {
+        max-width: 478px;
+    }
+
+    .confirmation-title {
+        font-size: 28px;
+    }
+
+    .confirmation-message {
+        font-size: 24px;
+    }
+
+    .action-buttons {
+        bottom: 19px;
+        left: 70%;
+        transform: translateX(-50%);
+        width: auto;
+    }
+
+    .btn {
+        width: 100px;
+    }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 1280px) {
+    .content-wrapper {
+        padding: 40px 40px 40px 40px;
+    }
+}
+
+/* Smooth Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-container {
+    animation: fadeIn 0.4s ease-out;
+}
+
+.error-icon-container {
+    animation: fadeIn 0.5s ease-out 0.1s both;
+}
+
+.confirmation-content {
+    animation: fadeIn 0.5s ease-out 0.2s both;
+}
+
+.action-buttons {
+    animation: fadeIn 0.5s ease-out 0.3s both;
+}
+

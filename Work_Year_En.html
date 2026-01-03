@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Work years - Rookierise Portal Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-container">
+        <!-- Main Content Only -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- Title Section -->
+                <div class="title-section">
+                    <div class="breadcrumb">
+                        <span class="breadcrumb-item">Human Resources</span>
+                        <span class="breadcrumb-separator">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 12L10 8L6 4" stroke="rgba(10, 0, 61, 0.5)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                        <span class="breadcrumb-item active">Company Work years</span>
+                    </div>
+                    <div class="year-toggle">
+                        <button class="toggle-btn">Current year</button>
+                        <button class="toggle-btn active">Next year</button>
+                    </div>
+                </div>
+
+                <!-- Year Cards -->
+                <div class="cards-container">
+                    <!-- Card 1: 2025 -->
+                    <div class="year-card">
+                        <div class="card-year">2025</div>
+                        <div class="card-field field-year">
+                            <span class="field-label">Year</span>:2025
+                        </div>
+                        <div class="card-field field-start-date">
+                            <span class="field-label">start Date</span>:1-1-2025
+                        </div>
+                        <div class="card-field field-end-date">
+                            <span class="field-label">End Date</span>:31-12-2025
+                        </div>
+                        <div class="card-field is-current-field">
+                            <span class="field-label">Is Current</span>
+                        </div>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="current-2025" value="yes" checked>
+                                <span class="radio-custom"></span>
+                                <span class="radio-label">Yes</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="current-2025" value="no">
+                                <span class="radio-custom"></span>
+                                <span class="radio-label">No</span>
+                            </label>
+                        </div>
+                        <button class="manage-btn">Manage Vacation type</button>
+                    </div>
+
+                    <!-- Card 2: 2026 -->
+                    <div class="year-card">
+                        <div class="card-year">2026</div>
+                        <div class="card-field field-year">
+                            <span class="field-label">Year</span>:2026
+                        </div>
+                        <div class="card-field field-start-date">
+                            <span class="field-label">start Date</span>:1-1-2026
+                        </div>
+                        <div class="card-field field-end-date">
+                            <span class="field-label">End Date</span>:31-12-2026
+                        </div>
+                        <div class="card-field is-current-field">
+                            <span class="field-label">Is Current</span>
+                        </div>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="current-2026" value="yes">
+                                <span class="radio-custom"></span>
+                                <span class="radio-label">Yes</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="current-2026" value="no" checked>
+                                <span class="radio-custom"></span>
+                                <span class="radio-label">No</span>
+                            </label>
+                        </div>
+                        <button class="manage-btn">Manage Vacation type</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
